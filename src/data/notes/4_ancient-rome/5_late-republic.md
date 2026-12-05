@@ -245,3 +245,7 @@ The Gracchi’s reforms and the Social War exposed disputes over who shared in R
 - ~34–32 BCE: Octavian intensified propaganda against Antony, portraying his relationship with Cleopatra and adoption of eastern royal customs as a betrayal of Roman traditions; Rome declared war on Cleopatra.
 - 2 September 31 BCE: After disrupting enemy supply lines, Agrippa and Octavian defeated Antony and Cleopatra’s fleet at Actium. The pair fled to Egypt, and their remaining land forces surrendered.
 - August 30 BCE: Octavian took Alexandria. Antony and Cleopatra died shortly afterward, and Octavian had Caesarion executed and annexed Egypt, ending Ptolemaic rule.
+- 29 BCE: Octavian celebrated three triumphs for his victories in Illyricum, Actium, and Egypt.
+- ~28 BCE: Octavian and Agrippa reduced civil-warm armies, stationing some in frontiers and conducated a census to review Senate membership.
+- ~28–25 BCE: Agrippa constructed the original Pantheon, while Augustus dedicated the Temple of Apollo on the Palatine Hill.
+- 27 BCE: Octavian restored Senate authority but received 10 years of provincial control with most Roman legions and honorific title Augustus. He called himself princeps (first citizen), maintaining republican traditions while having authority.
