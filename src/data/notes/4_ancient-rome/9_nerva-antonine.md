@@ -47,7 +47,9 @@ Combined effective hands-off administration, cooperation with the Senate and mil
 
 ### Hadrian
 
-A devoted admirer of Greek culture. Despite his reputation as a peaceful emperor, he possessed extensive military experience and maintained close relationships with his soldiers. His foreign policy prioritized defensible frontiers and political influence beyond Rome's borders rather than continued territorial expansion.
+A devoted admirer of Greek culture. Despite his reputation as a peaceful emperor, he possessed extensive military experience and maintained close relationships with his soldiers. His foreign policy prioritized defensible frontiers and political influence beyond Rome's borders rather than continued territorial expansion. He frequently traveled, and stayed in newly constructed Tivoli when in Italy.
+
+His provincial focus, philhellenism, unconventional personal life and willingness to abandon established aristocratic traditions contributed to his strained relationship with the Senate.
 
 - 76 CE: Born into a wealthy Hispano-Roman senatorial family originating from Italica.
 - 86 CE: Following his father's death, was placed under the guardianship of Trajan and Publius Acilius Attianus.
@@ -64,6 +66,28 @@ A devoted admirer of Greek culture. Despite his reputation as a peaceful emperor
 - 118 CE: Four prominent former consuls were executed over an alleged conspiracy against Hadrian, damaging his relationship with the Senate.
 - 118 CE: Sought to restore senatorial trust by distancing himself from the executions and directing proceeds from fines to the state treasury.
 - 118 CE: Cancelled outstanding debts owed to the state, expanded alimenta system, and organized games.
-- 121–125 CE: Undertook a provincial tour, personally inspecting military installations, provincial administration and public infrastructure. He toured in the Rhine (strengtehn Limes Germanicus), Britain (Hadria's Wall), Meuretania (), Parthia (negotating a peaceful border), Athens (promoted cultural imporvements).
+- 121–125 CE: Undertook a provincial tour, personally inspecting military installations, provincial administration and public infrastructure. He toured in the Rhine (strengthen Limes Germanicus), Britain (Hadrian's Wall), Meuretania (), Parthia (negotiating a peaceful border), Athens (promoted cultural imporvements).
 - ~125 CE: The reconstruction of the Pantheon was completed, replacing Agrippa's earlier temple with a monumental domed structure.
 - ~118–138 CE: Developed an extensive imperial villa complex at Tivoli, incorporating artistic influences from across the empire, particularly Greece.
+- 127 CE: Toured Italy and reorganized it into four districts, reducing traditional Italian autonomy and provoking aristocratic opposition.
+- 128 CE: Undertook another tour, going through North Africa (strengthening defences), Athens (promoted Panhellenion), east (reinforcing client kings), Judaea (reconstructed Jerusalem as Aelia Capitolina with pagan monuments)
+- October 130 CE: Companion Antinous mysteriously drowned in the Nile; Hadrian established a religious cult and founded the city of Antinoöpolis.
+- 132-136 CE: Bar Kokhba revolt (Third Jewish War): Jewish forces established an independent administration; Roman victory was costly. Judaea was renamed Syria Palaestina with restrictions on religious practices, and no longer centre of Jewish life, increasing importance of diaspora (Galilee and Babylonia).
+  ~134–138 CE: Returned to Italy; deteriorating health contributed to strained relationships and concerns over succession.
+- 136-138 CE: Hadrian adopted Lucius Ceionius Commodus as hei despite his poor health; Marcus Aurelius was betrothed to his daughter, possibly reflecting Hadrian's longer-term succession plans. He governed Pannonia but died before succeeding him.
+- ~136–137 CE: Forced his brother-in-law Servianus and great-nephew Fuscus to commit suicide over an alleged conspiracy, further damaging his relationship with the Senate.
+- 25 February 138 CE: Adopted Antoninus Pius on the condition that he adopt both Marcus Aurelius and Lucius Verus.
+- 10 July 138 CE: Hadrian died at Baiae following a prolonged illness.
+
+### Antoninus Pius
+
+Primarily a civilian administrator with a strong senatorial background. Conservative by temperament, he prioritized continuity, fiscal prudence and the maintenance of existing institutions over ambitious reforms. He prioritized infrastructure maintenance over monumental construction, particularly investing in roads. He strengthened legal protections for slaves, making unjustified killing punishable and forcing cruel masters to sell their slaves.
+
+He never left Italy during his reign, governing the provinces through correspondence. He retained much of Hadrian's administrative staff, extended their tenure to ensure continuity, and continued the diplomatic policy of securing the frontiers through client kingdoms and negotiation rather than military campaigns.
+
+His personal generosity and cooperative relationship with the Senate contributed to one of the most internally stable periods of Roman imperial history, although his resistance to change may have left his successors less prepared for emerging external threats.
+
+- 138 CE: Secured Hadrian's deification despite senatorial opposition and reversed several of his punitive orders, earning the title Pius (dutiful).
+- ~139–142 CE: Roman forces advanced into southern Scotland, extending the British frontier north of Hadrian's Wall and constructed Antonine Wall.
+- ~140–150 CE: Roman forces conducted military campaigns against rebellious populations in Mauretania.
+- ~158 CE: Roman forces confronted unrest along the Danubian frontier during a period of administrative reorganization in Dacia.
