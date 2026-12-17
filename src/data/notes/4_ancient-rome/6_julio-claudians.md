@@ -47,6 +47,7 @@ Established the Principate, concentrating power in his own hands while preservin
 - 12 BCE: Became pontifex maximus after Lepidus’s death.
 - 11–2 BCE: After Agrippa’s death, Tiberius married Julia. He withdrew to Rhodes in 6 BCE, and Augustus exiled Julia on charges of adultery in 2 BCE.
 - 2–4 CE: Lucius died in 2 CE, and Gaius died in 4 CE after being wounded in Armenia.
+- 2 BCE–4 CE: Introduced laws restricting the number and circumstances of slave manumissions, attempting to regulate the growing freed population.
 
 ### Transfer of power
 
@@ -93,7 +94,9 @@ Began his reign with popular measures, including recalling exiles and staging pu
 
 ### Claudius
 
-An underestimated scholar, Claudius became an active administrator who expanded the imperial bureaucracy and relied on freedmen in senior roles. The conquest of Britain was his reign’s largest territorial gain, while his marriage to Agrippina the Younger reshaped the succession in Nero’s favour.
+An underestimated scholar, Claudius became an active administrator who expanded the imperial bureaucracy and relied on freedmen in senior roles. Freedmen thus had influential positions, although they remained socially subordinate to the freeborn aristocracy.
+
+The conquest of Britain was his reign’s largest territorial gain, while his marriage to Agrippina the Younger reshaped the succession in Nero’s favour.
 
 - ~10 BCE–37 CE: Claudius (brother of Germanicus) was excluded from political life due to his speech and physical difficulties but became a respected scholar of Etruscan and Carthaginian history.
 - 37 CE: Caligula appointed his uncle Claudius as co-consul, giving him his first major political office.

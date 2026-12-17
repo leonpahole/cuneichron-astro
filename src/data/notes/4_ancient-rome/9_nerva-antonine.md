@@ -5,6 +5,10 @@ locations: Rome, Italy
 
 # Nerva-Antonine dynasty
 
+By this time, Roman society was marked by extreme wealth inequality. At the bottom were slaves and the urban and rural poor, many of whom depended on subsistence farming, irregular employment, patronage or public assistance. Above them were merchants, artisans and landowners of varying prosperity. The equestrian and senatorial orders required large fortunes. Above them all stood the emperor, whose vast estates, mines and control of imperial revenues dwarfed even the wealthiest aristocrats and reinforced his political and military authority.
+
+Agriculture remained the foundation of the economy. Wheat, barley and millet were staple crops, supplemented by legumes, fruits and vegetables. Olives and grapes were major commercial crops, processed into olive oil and wine and traded extensively throughout the Mediterranean.
+
 ## Timeline
 
 ### Nerva
@@ -83,7 +87,7 @@ His provincial focus, philhellenism, unconventional personal life and willingnes
 
 Primarily a civilian administrator with a strong senatorial background. Conservative by temperament, he prioritized continuity, fiscal prudence and the maintenance of existing institutions over ambitious reforms. He prioritized infrastructure maintenance over monumental construction, particularly investing in roads. He strengthened legal protections for slaves, making unjustified killing punishable and forcing cruel masters to sell their slaves.
 
-He never left Italy during his reign, governing the provinces through correspondence. He retained much of Hadrian's administrative staff, extended their tenure to ensure continuity, and continued the diplomatic policy of securing the frontiers through client kingdoms and negotiation rather than military campaigns.
+He never left Italy during his reign, governing the provinces through correspondence. He retained much of Hadrian's administrative staff, extended their tenure to ensure continuity, and continued the diplomatic policy of securing the frontiers through client kingdoms and negotiation rather than military campaigns. Imperial administration continued shifting senior bureaucratic appointments from imperial freedmen towards equestrians, strengthening the role of the equestrian order.
 
 His personal generosity and cooperative relationship with the Senate contributed to one of the most internally stable periods of Roman imperial history, although his resistance to change may have left his successors less prepared for emerging external threats.
 

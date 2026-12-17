@@ -1,46 +1,35 @@
-# Astro Starter Kit: Basics
+# Cuneichron
 
-```sh
-npm create astro@latest -- --template basics
-```
+Cuneichron is a historical atlas and timeline. Its notes connect events, people, and places across time, from the formation of the universe to recorded history.
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+## How to write historical notes
 
-## 🚀 Project Structure
+These instructions apply to anyone creating or editing notes in `src/data/notes/`.
 
-Inside of your Astro project, you'll see the following folders and files:
+### Shape the note
 
-```text
-/
-├── public/
-│   └── favicon.svg
-├── src
-│   ├── assets
-│   │   └── astro.svg
-│   ├── components
-│   │   └── Welcome.astro
-│   ├── layouts
-│   │   └── Layout.astro
-│   └── pages
-│       └── index.astro
-└── package.json
-```
+- Begin with YAML frontmatter. Add `topics`, `locations`, and `people` where relevant.
+- Give the note one clear H1 title.
+- Use concise introductory paragraphs to establish context.
+- Put dated events under `## Timeline`. Use `###` headings to group periods, themes, or people when that improves readability.
+- Each `###` heading can have its own overview.
+- Use `## Gallery` for images. Put each image in a list item, write descriptive alt text, and include a source link when available.
 
-To learn more about the folder structure of an Astro project, refer to [our guide on project structure](https://docs.astro.build/en/basics/project-structure/).
+### Write with care
 
-## 🧞 Commands
+- Use clear, compact prose. Explain why events matter, not only what happened (for example, why did the war start?).
+- Keep it relatively high-level. For example, instead of explaining in detail what happened in a battle, the outcome is enough, unless it is important.
+- Distinguish established evidence from interpretation, tradition, and disputed claims and state uncertaintly clearly ("according to legend ...")
+- Use neutral language, especially for religion, identity, conflict, and politically contested history. Represent differing interpretations fairly.
+- Do not invent facts, dates, quotations, sources, or certainty. Check claims against reliable references and preserve uncertainty where sources disagree.
+- Keep each note focused on its subject and period. Avoid repeating material that belongs in a related note.
+- Keep general information out of the time bullets and instead put them in either general overview or a overview of the subsection.
 
-All commands are run from the root of the project, from a terminal:
+### Format dates and timeline events
 
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
-
-## 👀 Want to learn more?
-
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+- Start each timeline bullet with a date, then a colon and the event: `- ~500 BCE: Approximate event description.`
+- Use BCE and CE consistently. Mark approximate dates with `~`; use a date range when a development spans a period.
+- Supported dates include years and ranges, named months, and seasons, followed by BCE or CE. Deep-time dates can use `thousand`, `million`, or `billion` (for example, `~4.5 billion BCE`). If you need to use something unsupported, flag it to the user so they can add support for it.
+- Keep each bullet focused on one event or closely related developments. Split events when they need distinct dates or locations.
+- Put explanatory prose in the introduction or beneath a timeline subsection heading, not as an undated timeline bullet.
+- A new H2 heading ends the timeline. Use H3 headings for subsections within it.
