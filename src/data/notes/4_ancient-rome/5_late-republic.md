@@ -206,6 +206,7 @@ The Gracchi’s reforms and the Social War exposed disputes over who shared in R
 - August–September 48 BCE: Caesar pardoned several defeated opponents, including Brutus, continuing his policy of clemency.
 - September 48–47 BCE: Ptolemy XIII’s government had Pompey killed on arrival in Egypt.
 - 48–47 BCE: Alexandrian War - Caesar intervened in the Egyptian succession dispute, fought in Alexandria, and defeated Ptolemy at the Battle of the Nile, restoring Cleopatra VII under Roman protection.
+- 48 BCE: A fire during Alexandria War reportedly destroyed a collection of books associated with the Library of Alexandria.
 - 47 BCE: Caesar defeated Pharnaces II at Zela (veni, vidi, vici).
 - 47 BCE: Back in Rome, Caesar removed Antony from control of the city after unrest and persuaded mutinous veterans to return to service.
 - 46 BCE: Caesar defeated the senatorial forces at Thapsus, and Cato took his own life at Utica. Back in Rome, Caesar celebrated triumphs (Gaul, Egypt, Pontus, and Africa); Vercingetorix was executed.
@@ -218,6 +219,7 @@ The Gracchi’s reforms and the Social War exposed disputes over who shared in R
 
 - 46 BCE: Cleopatra VII visited Rome with her son Caesarion, strengthening ties between Rome and Egypt.
 - 45 BCE: Caesar celebrated a triumph after his victory in Hispania, appointed loyalists as replacement consuls, and fuelled fears of monarchy by wearing triumphal regalia and accepting exceptional honours.
+- ~45 BCE: Caesar restricted daytime wheeled traffic in Rome to reduce congestion, shifting most commercial deliveries to nighttime.
 - Early 44 BCE: Caesar became dictator for life and prepared a campaign against Parthia. He publicly refused a diadem offered by Mark Antony.
 - 15 March 44 BCE: A group of senators led by Brutus and Cassius assassinated Caesar during a Senate meeting, hoping to prevent monarchy. His death triggered a new political crisis.
 
@@ -242,6 +244,7 @@ The Gracchi’s reforms and the Social War exposed disputes over who shared in R
 - 36–34 BCE: Antony’s invasion of Media Atropatene ended in a costly retreat. He later seized Armenia and, in the Donations of Alexandria, granted royal titles and territorial claims to his children with Cleopatra. Caesarion’s recognition as Caesar’s son and Egypt’s co-ruler challenged Octavian's legitimacy.
 - 35–33 BCE: Octavian campaigned in Illyricum, subduing rebellious communities and strengthening his military reputation.
 - 33 BCE: The triumvirate expired; Octavian publicised Antony’s wish to be buried in Alexandria to discredit him. Antony’s supporters fled Rome.
+- - 33 BCE: As aedile, Agrippa improved Rome's water supply and public bathing facilities, making baths more accessible to ordinary citizens.
 - ~34–32 BCE: Octavian intensified propaganda against Antony, portraying his relationship with Cleopatra and adoption of eastern royal customs as a betrayal of Roman traditions; Rome declared war on Cleopatra.
 - 2 September 31 BCE: After disrupting enemy supply lines, Agrippa and Octavian defeated Antony and Cleopatra’s fleet at Actium. The pair fled to Egypt, and their remaining land forces surrendered.
 - August 30 BCE: Octavian took Alexandria. Antony and Cleopatra died shortly afterward, and Octavian had Caesarion executed and annexed Egypt, ending Ptolemaic rule.

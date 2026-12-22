@@ -5,9 +5,21 @@ locations: Rome, Italy
 
 # Nerva-Antonine dynasty
 
-By this time, Roman society was marked by extreme wealth inequality. At the bottom were slaves and the urban and rural poor, many of whom depended on subsistence farming, irregular employment, patronage or public assistance. Above them were merchants, artisans and landowners of varying prosperity. The equestrian and senatorial orders required large fortunes. Above them all stood the emperor, whose vast estates, mines and control of imperial revenues dwarfed even the wealthiest aristocrats and reinforced his political and military authority.
+By this time, Roman society was marked by wealth inequality. At the bottom were slaves and the urban and rural poor, many of whom depended on subsistence farming, irregular employment, patronage or public assistance. Above them were merchants, artisans and landowners of varying prosperity. The equestrian and senatorial orders required large fortunes. Above them all stood the emperor, whose vast estates, mines and control of imperial revenues dwarfed even the wealthiest aristocrats and reinforced his political and military authority.
 
 Agriculture remained the foundation of the economy. Wheat, barley and millet were staple crops, supplemented by legumes, fruits and vegetables. Olives and grapes were major commercial crops, processed into olive oil and wine and traded extensively throughout the Mediterranean.
+
+Education was mostly private and accessible to wealthier families, with educated Greek slaves often serving as tutors. Primary education focused on reading, writing and arithmetic, relying heavily on memorization and corporal punishment. Secondary education focused on grammar and classical Greek and Latin literature, while advanced education emphasized rhetoric, public speaking and legal argumentation. Scientific and technical subjects were less central to traditional elite education.
+
+Traditional Roman polytheism coexisted with increasingly popular Eastern religions. Mystery cults offered initiation ceremonies, secret religious knowledge and, in some cases, promises of personal salvation. Unlike Christianity, most pagan cults allowed followers to worship multiple deities and participate in different religious traditions. Christianity attracted followers from all social classes, including slaves, women and the poor.
+
+Greek philosophy remained influential among educated Romans, particularly Stoicism and Epicureanism. Both sought mental tranquillity but differed in their approach to achieving it: Stoicism emphasized living according to reason and nature, accepting circumstances beyond one's control and fulfilling one's duties regardless of personal hardship, while Epicureanism sought happiness through freedom from pain, fear and disturbance, emphasizing moderation, friendship and simple pleasures.
+
+Daily life revolved around daylight, with most Romans rising at dawn. Urban citizens often began their day by visiting their patrons (salutatio), receiving money or gifts in exchange for loyalty and social prestige. Work generally occupied the morning and early afternoon, followed by bathing, recreation and dinner. Religious festivals, public games and holidays frequently interrupted the working calendar. Forums were center of political, judicial and religios life. There was no street lighting. Baths became central to social life, providing relatively affordable access to hygiene, exercise and recreation.
+
+Romans divided daylight and nighttime into twelve hours each. Consequently, the length of an hour varied according to the season. In Rome, a daylight hour lasted approximately 45 minutes in winter and 75 minutes in summer. Sundials and water clocks were used to measure time.
+
+Breakfast and lunch were generally light meals consisting of bread, fruit, nuts or cold meat. Dinner (cena) was the main meal, often shared with family and friends. Wealthier Romans reclined on couches and enjoyed multiple courses featuring meat, fish, eggs, legumes, vegetables and fruit. Wine, commonly diluted with water, was widely consumed. Dinner parties also served as important occasions for social networking and displays of wealth.
 
 ## Timeline
 
@@ -95,3 +107,54 @@ His personal generosity and cooperative relationship with the Senate contributed
 - ~139–142 CE: Roman forces advanced into southern Scotland, extending the British frontier north of Hadrian's Wall and constructed Antonine Wall.
 - ~140–150 CE: Roman forces conducted military campaigns against rebellious populations in Mauretania.
 - ~158 CE: Roman forces confronted unrest along the Danubian frontier during a period of administrative reorganization in Dacia.
+- 140–147 CE: Prepared Marcus Aurelius as his heir, granting him the consulship, the title of Caesar and tribunician power, and arranging his marriage to daughter Faustina.
+- 152–154 CE: Lucius Verus served as quaestor and subsequently consul but remained largely excluded from imperial administration.
+- March 161 CE: Died after 23 years of rule.
+
+### Marcus Aurelius and Lucius Verus
+
+Marcus embraced Stoicism under Junius Rusticus and gained extensive administrative experience under Antoninus but lacked military and provincial experience. Lucius received a similar education but showed greater interest in entertainment and leisure.
+
+Despite his indulgent lifestyle, Lucius proved an effective delegator, entrusting military and administrative responsibilities to competent subordinates.
+
+- March 161 CE: Marcus insisted on sharing imperial authority with Lucius, establishing Rome's first formal joint emperorship, although Marcus remained the senior partner. Both secured the Praetorian Guard's loyalty with an unprecedented donative.
+- August 161 CE: Faustina gave birth to Commodus, the future imperial heir.
+- ~162 CE: Flooding of the Tiber caused extensive destruction and food shortages in Rome, prompting imperial relief efforts.
+- 164 CE: Lucius married Marcus's daughter Lucilla, strengthening dynastic ties.
+- 169 CE: Lucius died following a sudden illness.
+- ~170–175 CE: During his military campaigns, Marcus composed much of his Meditations, a collection of personal reflections grounded in Stoic philosophy.
+- July 175 CE: Commodus assumed the toga virilis in a military camp, reinforcing his legitimacy as imperial heir and strengthening his army relationship.
+
+### Roman-Parthian War
+
+Following decades of internal divisions, a reunified Parthian Empire under Vologases IV sought to challenge Roman influence over Armenia. The death of Antoninus Pius and the accession of two emperors without military experience presented a favorable opportunity to overturn the existing balance of power in the East.
+
+- 161 CE: Vologases IV invaded Armenia and replaced its Roman-backed king.
+- 161 CE: Initial Roman counteroffensives in Armenia and Syria ended in major defeats.
+- 162 CE: Lucius travelled east to oversee the war from Antioch, delegating military operations to capable generals. Reinforcements were transferred from the Rhine and Danube frontiers.
+- 163-166 CE: Rome captured Armenian and Parthian capitals and other important cities. Parthia accepted peace and conceded territory in northern Mesopotamia.
+- ~165–166 CE: Returning troops spread the Antonine Plague (possibly smallpox), causing severe demographic, economic and military losses.
+
+### Marcomannic Wars
+
+Rome had traditionally maintained stability along the Germanic frontier by exploiting tribal rivalries, cultivating loyal rulers and controlling access to Roman markets. The redeployment of legions during the Parthian War and manpower shortages caused by the Antonine Plague weakened Roman defences, encouraging greater cooperation among tribes seeking economic concessions, tribute and settlement within the empire.
+
+- 166–167 CE: Germanic tribes exploited weakened Roman frontier defences, launching incursions into Pannonia and Moesia.
+- 168 CE: Both emperors raised new legions and established military headquarters at Aquileia to address the Danubian threat.
+- 169–170 CE: The Iazyges (Sarmatian nomads) invaded Dacia and Moesia, while other tribes raided the Balkans and penetrated Greece.
+- ~170 CE: A Marcomannic coalition under King Ballomar defeated Rome in Noricum and threatened Italy itself. Roman reinforcements repelled the invasion.
+- 170–172 CE: Marcus negotiated separate agreements with Quadi and Iazyges, fragmenting the coalition before launching campaigns against Marcomanni.
+- 172–173 CE: Marcomanni agreed to return prisoners and respect a neutral zone north of the Danube. The Quadi and Iazyges resumed hostilities.
+- ~174 CE: Roman forces gained the upper hand against the Quadi and Iazyges. Events become celebrated the lightning and rain miracles.
+- 175 CE: Marcus imposed peace on the Quadi. Peace with Iazyges was hastened due to Cassius's revolt - they returned prisoners and provided 8,000 cavalrymen.
+
+### Cassius's revolt
+
+The prolonged Danubian campaigns generated growing opposition among senators and eastern provincials, who questioned the allocation of imperial resources to warfare while the empire suffered from plague, depopulation, food shortages and unrest elsewhere. Marcus's deteriorating health and the young age of Commodus also raised concerns over imperial succession.
+
+- 171–172 CE: Moorish raids into Hispania, unrest in Britain and a tax-related uprising in Egypt exposed the consequences of Danube concentration.
+- Spring 175 CE: Cassius, governor of Syria, proclaimed himself emperor, possibly following false reports of Marcus's death, with Egypt and Judaea support.
+- July 175 CE: Cassius was assassinated by his own soldiers, Marcus pursued reconciliation rather than reprisals.
+- 175–176 CE: Marcus and Commodus toured the eastern provinces to restore loyalty. Faustina died during the journey in Cappadocia.
+- 175–176 CE: Prohibited senators from governing their home provinces and eployed troops across distant regions to reduce the risk of regional rebellions.
+- 176 CE: Visited Athens, where he endowed four philosophical chairs representing Platonism, Aristotelianism, Epicureanism and Stoicism.
