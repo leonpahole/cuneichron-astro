@@ -170,3 +170,14 @@ The prolonged Danubian campaigns generated growing opposition among senators and
 - 178–179 CE: Marcus systemically occupied territory, resettling captives in the empire to counter depopulation. He intended to establish two new provinces.
 - 179 CE: Roman forces inflicted a decisive defeat on the Marcomanni, Quadi and their allies.
 - 17 March 180 CE: Marcus died following an illness, possibly the Antonine Plague, leaving Commodus as sole emperor and the northern campaigns unfinished.
+
+### Commodus
+
+Commodus lacked the administrative commitment and senatorial cooperation that characterized his predecessors. He secured popular and military support through generous donatives and extravagant games, while delegating imperial administration to personal favourites. His relationship with the Senate deteriorated through repeated purges, property confiscations and the sale of public offices.
+
+- 180 CE: Made peace with Marcomanni and Quadi despite opposition from military advisers. Back in Rome, secured popular support through donatives and games.
+- 180–182 CE: Delegated administration to his chamberlain Soterus, who resorted to property confiscations to finance expenditure.
+- 182 CE: Failed attempt on his life and Soterus's assasination organized by his sister Lucilla triggered purges of the senatorial and military leadership.
+- 182–185 CE: Praetorian prefect Perennis effectively governed the empire, maintaining financial stability despite growing political repression.
+- 183–184 CE: Roman forces suppressed unrest in Dacia and Britain.
+- 185 CE: A military revolt in Britain enabled chamberlain Cleander to engineer Perennis's execution and assume control of administration.
