@@ -21,6 +21,8 @@ Romans divided daylight and nighttime into twelve hours each. Consequently, the 
 
 Breakfast and lunch were generally light meals consisting of bread, fruit, nuts or cold meat. Dinner (cena) was the main meal, often shared with family and friends. Wealthier Romans reclined on couches and enjoyed multiple courses featuring meat, fish, eggs, legumes, vegetables and fruit. Wine, commonly diluted with water, was widely consumed. Dinner parties also served as important occasions for social networking and displays of wealth.
 
+Despite Marcus's effective leadership, his reign exposed growing structural weaknesses within the empire. Germanic migrations and increasing tribal cooperation threatened the northern frontier, while the Antonine Plague reduced agricultural production, tax revenues and military manpower. Cassius's revolt also exposed growing tensions between the eastern and western provinces.
+
 ## Timeline
 
 ### Nerva
@@ -158,3 +160,13 @@ The prolonged Danubian campaigns generated growing opposition among senators and
 - 175–176 CE: Marcus and Commodus toured the eastern provinces to restore loyalty. Faustina died during the journey in Cappadocia.
 - 175–176 CE: Prohibited senators from governing their home provinces and eployed troops across distant regions to reduce the risk of regional rebellions.
 - 176 CE: Visited Athens, where he endowed four philosophical chairs representing Platonism, Aristotelianism, Epicureanism and Stoicism.
+
+### Marcus Aurelius - final years and northern campaigns
+
+- 176 CE: Marcus and Commodus returned to Rome and celebrated a joint triumph. The Column of Marcus Aurelius commemorated the Danubian campaigns.
+- 177 CE: Commodus became the youngest consul in Roman history and was elevated to Augustus, becoming co-emperor.
+- 177–178 CE: The Quadi and Marcomanni resumed hostilities, relying on guerrilla tactics rather than conventional battles.
+- 178 CE: Commodus married Bruttia Crispina before accompanying Marcus back to the Danubian frontier.
+- 178–179 CE: Marcus systemically occupied territory, resettling captives in the empire to counter depopulation. He intended to establish two new provinces.
+- 179 CE: Roman forces inflicted a decisive defeat on the Marcomanni, Quadi and their allies.
+- 17 March 180 CE: Marcus died following an illness, possibly the Antonine Plague, leaving Commodus as sole emperor and the northern campaigns unfinished.
