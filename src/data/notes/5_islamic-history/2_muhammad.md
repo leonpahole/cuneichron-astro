@@ -7,7 +7,7 @@ locations: Arabian Peninsula
 
 Muhammad, regarded as a mortal prophet, founded Islam, an Abrahamic monotheistic religion that recognizes earlier prophets, including Abraham, Moses and Jesus (recognizing him as prophet but rejects his dvinity), and understands itself as restoring and completing their original teachings.
 
-Muhammad's reported conduct (Sunnah), preserved primarily through accounts of his statements and actions (Hadith), became a model for Muslim religious observance, morality and social behaviour.
+Muhammad's reported conduct (Sunnah), preserved primarily through accounts of his statements and actions (Hadith), became a model for Muslim religious observance, morality and social behaviour. His companions (Sahaba), those who encountered him as believers and died as Muslims, played a central role in transmitting his teachings. Sunni revere them, while Shia evaluate them individually, contributing to different Hadith collections.
 
 ## Timeline
 
