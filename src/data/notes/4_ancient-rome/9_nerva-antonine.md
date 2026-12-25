@@ -173,7 +173,9 @@ The prolonged Danubian campaigns generated growing opposition among senators and
 
 ### Commodus
 
-Commodus lacked the administrative commitment and senatorial cooperation that characterized his predecessors. He secured popular and military support through generous donatives and extravagant games, while delegating imperial administration to personal favourites. His relationship with the Senate deteriorated through repeated purges, property confiscations and the sale of public offices.
+Commodus lacked the administrative commitment and senatorial cooperation that characterized his predecessors. He secured popular and military support through donatives and extravagant games, while delegating imperial administration to favourites. His relationship with the Senate deteriorated through repeated purges, property confiscations and the sale of public offices. His obsession with gladiatorial combat and identification with Hercules undermined imperial dignity and gradually alienated his supporters.
+
+His reign weakened senatorial influence, destabilized imperial administration and eroded military discipline.
 
 - 180 CE: Made peace with Marcomanni and Quadi despite opposition from military advisers. Back in Rome, secured popular support through donatives and games.
 - 180–182 CE: Delegated administration to his chamberlain Soterus, who resorted to property confiscations to finance expenditure.
@@ -181,3 +183,9 @@ Commodus lacked the administrative commitment and senatorial cooperation that ch
 - 182–185 CE: Praetorian prefect Perennis effectively governed the empire, maintaining financial stability despite growing political repression.
 - 183–184 CE: Roman forces suppressed unrest in Dacia and Britain.
 - 185 CE: A military revolt in Britain enabled chamberlain Cleander to engineer Perennis's execution and assume control of administration.
+- 185–190 CE: Cleander enriched himself through the sale of public offices, intensified aristocratic purges and assumed control of the Praetorian Guard.
+- 186–187 CE: Deserters under Maternus raided Gaul and Hispania before being defeated. Subsequent assassination plots intensified Commodus's paranoia.
+- 190 CE: Grain shortages triggered popular unrest in Rome, forcing Commodus to sacrifice Cleander to appease the population.
+- 190–192 CE: Assumed control but neglected administration, exhausting imperial finances through spectacles and personal spending.
+- 191–192 CE: Increasingly identified himself with Hercules, asserting divine legitimacy and renaming Rome, the legions and calendar months after himself.
+- 31 December 192 CE: Assassinated by members of his inner circle who feared another purge.
